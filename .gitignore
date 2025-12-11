@@ -1,0 +1,13 @@
+# Ignore the Virtual Environment
+venv/
+env/
+
+# Ignore Python Cache
+__pycache__/
+*.py[cod]
+
+# Ignore Database (Optional: Keep this if you want to share your test users)
+# db.sqlite3
+
+# Ignore OS files
+.DS_Store
